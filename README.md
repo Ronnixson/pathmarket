@@ -27,3 +27,5 @@ Notes & next steps
 Added:
 - Category thumbnails in assets/categories/ (10 images)
 - Brand icon in assets/brand_icon.jpg
+
+- Developers (ITpath) Mutalya Ronnie & Elisha Odong @itpath.netlify.app
